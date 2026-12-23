@@ -32,7 +32,7 @@ import kz.qarjyflow.ui.home.HomeRoute
 import kz.qarjyflow.ui.profile.ProfileRoute
 import kz.qarjyflow.ui.rates.RatesRoute
 
-/** Экрандардың маршруттары. Жаңа экран қосу керек болса, Аминаға айтыңыз. */
+/** Экрандардың маршруттары. Жаңа экран қосу керек болса, Нұрдаулетке айтыңыз. */
 sealed class Screen(val route: String) {
     data object Home : Screen("home")
     data object Analytics : Screen("analytics")
@@ -52,7 +52,7 @@ private val tabs = listOf(
 
 /**
  * Навигация: төменгі 4 таб + «Операция қосу» экраны.
- * ИЕСІ: Амина. Басқалар тек өз composable(...) жолындағы Route шақыруын өзгерте алады.
+ * ИЕСІ: Нұрдаулет. Басқалар тек өз composable(...) жолындағы Route шақыруын өзгерте алады.
  */
 @Composable
 fun QarjyNavHost() {

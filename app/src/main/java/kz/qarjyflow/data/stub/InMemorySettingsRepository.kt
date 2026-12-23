@@ -8,7 +8,7 @@ import kz.qarjyflow.domain.model.Currencies
 
 /**
  * УАҚЫТША. Баптауларды жадта сақтайды.
- * Амина PrefsSettingsRepository-ді қосқаннан кейін бұл файлды өшіреді.
+ * Нұрасыл PrefsSettingsRepository-ді қосқаннан кейін бұл файлды өшіреді.
  */
 class InMemorySettingsRepository : SettingsRepository {
 

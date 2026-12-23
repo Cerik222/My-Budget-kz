@@ -14,7 +14,7 @@ import kz.qarjyflow.data.stub.StubRatesRepository
  * ОРТАҚ ФАЙЛ. Әр қатысушы тек ӨЗ жолын өзгертеді:
  *  - transactionRepository: Бақытбек (Room)
  *  - ratesRepository:       Нұрасыл (Retrofit + Room)
- *  - settingsRepository:    Амина (SharedPreferences)
+ *  - settingsRepository:    Нұрасыл (SharedPreferences)
  */
 class AppContainer(private val context: Context) {
 
@@ -24,6 +24,6 @@ class AppContainer(private val context: Context) {
     // Нұрасыл: NetworkRatesRepository(api, database.rateDao()) қояды
     val ratesRepository: RatesRepository by lazy { StubRatesRepository() }
 
-    // Амина: PrefsSettingsRepository(context) қояды
+    // Нұрасыл: PrefsSettingsRepository(context) қояды
     val settingsRepository: SettingsRepository by lazy { InMemorySettingsRepository() }
 }

@@ -2,7 +2,7 @@ package kz.qarjyflow.domain.model
 
 /**
  * Санаттар. Әр санат кіріске не шығысқа жатады.
- * Атауы экранда strings.xml арқылы көрсетіледі (ui/components/Labels.kt, Амина жасайды).
+ * Атауы экранда strings.xml арқылы көрсетіледі (ui/components/Labels.kt, Нұрдаулет жасайды).
  */
 enum class Category(val type: TransactionType) {
     FOOD(TransactionType.EXPENSE),

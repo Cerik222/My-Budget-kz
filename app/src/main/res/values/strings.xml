@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Ортақ жолдар. Әр қатысушы өз жолдарын ӨЗ файлына жазады:
-         strings_bakytbek.xml, strings_nurasyl.xml, strings_amina.xml, strings_nurdaulet.xml.
+         strings_bakytbek.xml, strings_nurasyl.xml, strings_nurdaulet.xml.
          Солай істесек, бір файлда конфликт болмайды. -->
     <string name="app_name">QarjyFlow</string>
 

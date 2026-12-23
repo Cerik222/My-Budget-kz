@@ -6,7 +6,7 @@ import kotlinx.coroutines.flow.StateFlow
  * Пайдаланушы баптаулары мен профилі (келісім).
  *
  * Қазір AppContainer-де уақытша InMemorySettingsRepository тұр (қолданба жабылса, ұмытылады).
- * Амина SharedPreferences негізіндегі PrefsSettingsRepository жасап, оны ауыстырады.
+ * Нұрасыл SharedPreferences негізіндегі PrefsSettingsRepository жасап, оны ауыстырады.
  */
 interface SettingsRepository {
     /** Негізгі валюта: баланс пен аналитика осы валютада көрсетіледі. */

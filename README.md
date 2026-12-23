@@ -10,10 +10,9 @@
 
 | Участник | Часть проекта | Промпт | Журнал работы |
 |---|---|---|---|
-| Бақытбек | База данных (Room) и главный экран | [PROMPT](team/bakytbek/PROMPT.md) | [README](team/bakytbek/README.md) |
-| Нұрасыл | Сеть (Retrofit), курсы валют, WorkManager | [PROMPT](team/nurasyl/PROMPT.md) | [README](team/nurasyl/README.md) |
-| Амина | UI/UX, добавление операции, профиль | [PROMPT](team/amina/PROMPT.md) | [README](team/amina/README.md) |
-| Нұрдаулет | Аналитика, графики, качество и релиз | [PROMPT](team/nurdaulet/PROMPT.md) | [README](team/nurdaulet/README.md) |
+| Бақытбек | База данных (Room), главный экран, добавление операции | [PROMPT](team/bakytbek/PROMPT.md) | [README](team/bakytbek/README.md) |
+| Нұрасыл | Сеть (Retrofit), курсы валют, WorkManager, профиль и настройки | [PROMPT](team/nurasyl/PROMPT.md) | [README](team/nurasyl/README.md) |
+| Нұрдаулет | Общий UI (тема, навигация, состояния), аналитика, качество и релиз | [PROMPT](team/nurdaulet/PROMPT.md) | [README](team/nurdaulet/README.md) |
 
 ## Стек
 
@@ -29,7 +28,7 @@ kz.qarjyflow
 ├── domain/model/               – общие модели: Transaction, Category, CurrencyRate, AppError ...
 ├── data/repository/            – интерфейсы репозиториев (договорённость между участниками)
 ├── data/stub/                  – ВРЕМЕННЫЕ реализации, чтобы приложение работало с первого дня
-└── ui/                         – home (Бақытбек), add + profile (Амина), rates (Нұрасыл), analytics (Нұрдаулет)
+└── ui/                         – home + add (Бақытбек), rates + profile (Нұрасыл), analytics + theme/navigation/components (Нұрдаулет)
 ```
 
 ## Запуск

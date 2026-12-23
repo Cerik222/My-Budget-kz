@@ -14,9 +14,8 @@ import kz.qarjyflow.QarjyApp
  */
 object AppViewModelProvider {
     val Factory = viewModelFactory {
-        // Бақытбек: HomeViewModel
-        // Амина: AddTransactionViewModel, ProfileViewModel
-        // Нұрасыл: RatesViewModel
+        // Бақытбек: HomeViewModel, AddTransactionViewModel
+        // Нұрасыл: RatesViewModel, ProfileViewModel
         // Нұрдаулет: AnalyticsViewModel
     }
 }

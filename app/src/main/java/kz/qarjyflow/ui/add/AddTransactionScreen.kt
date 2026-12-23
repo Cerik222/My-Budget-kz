@@ -5,9 +5,9 @@ import kz.qarjyflow.ui.components.PlaceholderScreen
 
 /**
  * Операция қосу экраны: сома, валюта, санат, ескертпе, тексеру (валидация).
- * ИЕСІ: Амина. onBack сақталғаннан кейін алдыңғы экранға қайтарады.
+ * ИЕСІ: Бақытбек. onBack сақталғаннан кейін алдыңғы экранға қайтарады.
  */
 @Composable
 fun AddTransactionRoute(onBack: () -> Unit) {
-    PlaceholderScreen(title = "Операция қосу", owner = "Амина")
+    PlaceholderScreen(title = "Операция қосу", owner = "Бақытбек")
 }
