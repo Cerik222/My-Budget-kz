@@ -6,7 +6,7 @@
 ## Прогресс
 
 - [x] Шаг 1: DTO и Retrofit
-- [ ] Шаг 2: Хранение курсов
+- [x] Шаг 2: Хранение курсов
 - [ ] Шаг 3: Retry
 - [ ] Шаг 4: Репозиторий
 - [ ] Шаг 5: RatesViewModel
@@ -20,6 +20,9 @@
 - `data/remote/dto/RatesResponseDto.kt` — JSON-модель ответа `open.er-api.com` (`result`, `baseCode`, `timeLastUpdateUnix`, `rates`).
 - `data/remote/RatesApi.kt` — `suspend fun getLatest(): RatesResponseDto` (`@GET("v6/latest/USD")`).
 - `di/NetworkModule.kt` — `createOkHttpClient(isDebug)`, `createRetrofit(...)`, `createRatesApi(...)` (таймаут 10 с, logging `BODY` в debug / `NONE` в release).
+- `data/local/entity/RateEntity.kt` — таблица Room `rates` (`@PrimaryKey code: String`, `perUsd: Double`, `updatedAtMillis: Long`).
+- `data/local/dao/RateDao.kt` — `observeAll(): Flow<List<RateEntity>>`, `suspend fun upsertAll(rates: List<RateEntity>)`.
+- `data/mapper/RateMappers.kt` — `RatesResponseDto.toEntities(...)`, `RateEntity.toDomain()`, `CurrencyRate.toEntity()`, `List<RateEntity>.toDomain()`.
 
 ## Журнал
 
@@ -31,7 +34,13 @@
 - Дальше: ...
 -->
 
-### 2026-12-25 · Шаг 1: DTO и Retrofit
+### 2026-12-25 · Шаг 2: Хранение курсов (`RateEntity`, `RateDao`, `RateMappers`)
+- Сделал: добавил `RateEntity` (таблица `rates`), `RateDao` (`observeAll`, `upsertAll` с `REPLACE`), `RateMappers` (DTO → Entity с переводом секунд в миллисекунды и фильтрацией некорректных значений → `CurrencyRate`) и 5 unit-тестов в `RateMappersTest`.
+- Файлы: `data/local/entity/RateEntity.kt`, `data/local/dao/RateDao.kt`, `data/mapper/RateMappers.kt`, `test/.../data/mapper/RateMappersTest.kt`.
+- Другим (Бақытбеку для `QarjyDatabase` v2): добавить `RateEntity::class` в `@Database(entities = [TransactionEntity::class, RateEntity::class], version = 2)`, метод `abstract fun rateDao(): RateDao` и `MIGRATION_1_2` с SQL `CREATE TABLE IF NOT EXISTS \`rates\` (\`code\` TEXT NOT NULL, \`perUsd\` REAL NOT NULL, \`updatedAtMillis\` INTEGER NOT NULL, PRIMARY KEY(\`code\`))` через `.addMigrations(MIGRATION_1_2)`.
+- Дальше: шаг 3 — `util/Retry.kt` (`retryWithBackoff`) + `RetryTest`.
+
+### 2026-12-25 · Шаг 1: DTO и Retrofit (PR #2)
 - Сделал: добавил `RatesResponseDto` (`@SerializedName`), интерфейс `RatesApi` (`@GET("v6/latest/USD")`), `NetworkModule` (OkHttp с таймаутами 10 с, `HttpLoggingInterceptor` BODY/NONE, Retrofit + Gson) и unit-тесты `RatesNetworkTest`.
 - Файлы: `data/remote/dto/RatesResponseDto.kt`, `data/remote/RatesApi.kt`, `di/NetworkModule.kt`, `test/.../data/remote/RatesNetworkTest.kt`.
 - Другим: базовый сетевой слой готов (`NetworkModule.createRatesApi()`), общие файлы пока не менялись.
