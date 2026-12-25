@@ -5,7 +5,7 @@
 
 ## Прогресс
 
-- [ ] Шаг 1: CurrencyConverter
+- [x] Шаг 1: CurrencyConverter
 - [ ] Шаг 2: Компоненты состояний и подписи
 - [ ] Шаг 3: Analytics
 - [ ] Шаг 4: AnalyticsViewModel
@@ -17,8 +17,8 @@
 
 ## Что уже можно использовать другим
 
-_Пока ничего. Здесь перечисляйте готовые классы и функции с сигнатурами, например:_
-_`fun convert(amount: Double, from: String, to: String, rates: Map<String, Double>): Double?` в `domain/CurrencyConverter.kt`._
+- `CurrencyConverter.convert(amount: Double, from: String, to: String, rates: Map<String, Double>): Double?` (`domain/CurrencyConverter.kt`): перевод через USD, `null` если курса нет.
+- `CurrencyConverter.ratesMap(rates: List<CurrencyRate>): Map<String, Double>`: список из `RatesRepository` → Map для `convert`.
 
 ## Журнал
 
@@ -30,7 +30,11 @@ _`fun convert(amount: Double, from: String, to: String, rates: Map<String, Doubl
 - Дальше: ...
 -->
 
-_Записей пока нет._
+### 2026-12-24 · Шаг 1: CurrencyConverter
+- Сделал: конвертер валют через USD и функцию `ratesMap`, 5 JUnit-тестов.
+- Файлы: `domain/CurrencyConverter.kt`, `test/.../domain/CurrencyConverterTest.kt`.
+- Другим: Бақытбек может считать баланс, Нұрасыл — делать конвертер (сигнатуры выше).
+- Дальше: шаг 2, `StateViews` (Loading/Error/Empty) и `Labels`.
 
 ## Использование ИИ (для PDF-отчёта)
 
