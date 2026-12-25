@@ -6,6 +6,7 @@ import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import kz.qarjyflow.QarjyApp
 import kz.qarjyflow.ui.add.AddTransactionViewModel
+import kz.qarjyflow.ui.analytics.AnalyticsViewModel
 import kz.qarjyflow.ui.home.HomeViewModel
 
 /**
@@ -35,6 +36,14 @@ object AppViewModelProvider {
         }
         // Нұрасыл: RatesViewModel, ProfileViewModel
         // Нұрдаулет: AnalyticsViewModel
+        initializer {
+            val container = qarjyApp().container
+            AnalyticsViewModel(
+                transactionRepository = container.transactionRepository,
+                ratesRepository = container.ratesRepository,
+                settingsRepository = container.settingsRepository
+            )
+        }
     }
 }
 
