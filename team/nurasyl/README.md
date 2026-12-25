@@ -5,7 +5,7 @@
 
 ## Прогресс
 
-- [ ] Шаг 1: DTO и Retrofit
+- [x] Шаг 1: DTO и Retrofit
 - [ ] Шаг 2: Хранение курсов
 - [ ] Шаг 3: Retry
 - [ ] Шаг 4: Репозиторий
@@ -17,8 +17,9 @@
 
 ## Что уже можно использовать другим
 
-_Пока ничего. Здесь перечисляйте готовые классы и функции с сигнатурами, например:_
-_`fun convert(amount: Double, from: String, to: String, rates: Map<String, Double>): Double?` в `domain/CurrencyConverter.kt`._
+- `data/remote/dto/RatesResponseDto.kt` — JSON-модель ответа `open.er-api.com` (`result`, `baseCode`, `timeLastUpdateUnix`, `rates`).
+- `data/remote/RatesApi.kt` — `suspend fun getLatest(): RatesResponseDto` (`@GET("v6/latest/USD")`).
+- `di/NetworkModule.kt` — `createOkHttpClient(isDebug)`, `createRetrofit(...)`, `createRatesApi(...)` (таймаут 10 с, logging `BODY` в debug / `NONE` в release).
 
 ## Журнал
 
@@ -30,7 +31,11 @@ _`fun convert(amount: Double, from: String, to: String, rates: Map<String, Doubl
 - Дальше: ...
 -->
 
-_Записей пока нет._
+### 2026-12-25 · Шаг 1: DTO и Retrofit
+- Сделал: добавил `RatesResponseDto` (`@SerializedName`), интерфейс `RatesApi` (`@GET("v6/latest/USD")`), `NetworkModule` (OkHttp с таймаутами 10 с, `HttpLoggingInterceptor` BODY/NONE, Retrofit + Gson) и unit-тесты `RatesNetworkTest`.
+- Файлы: `data/remote/dto/RatesResponseDto.kt`, `data/remote/RatesApi.kt`, `di/NetworkModule.kt`, `test/.../data/remote/RatesNetworkTest.kt`.
+- Другим: базовый сетевой слой готов (`NetworkModule.createRatesApi()`), общие файлы пока не менялись.
+- Дальше: шаг 2 — `RateEntity`, `RateDao`, `RateMappers` + `RateMappersTest` (и передача списка изменений Бақытбеку для `Migration(1, 2)`).
 
 ## Использование ИИ (для PDF-отчёта)
 
