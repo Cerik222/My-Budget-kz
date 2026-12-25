@@ -3,7 +3,7 @@
     <!-- Ортақ жолдар. Әр қатысушы өз жолдарын ӨЗ файлына жазады:
          strings_bakytbek.xml, strings_nurasyl.xml, strings_nurdaulet.xml.
          Солай істесек, бір файлда конфликт болмайды. -->
-    <string name="app_name">QarjyFlow</string>
+    <string name="app_name">My Budget kz</string>
 
     <!-- Навигация -->
     <string name="nav_home">Басты</string>

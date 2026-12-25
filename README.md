@@ -1,4 +1,4 @@
-# QarjyFlow
+# My Budget kz (бұрынғы QarjyFlow)
 
 Мультивалютный учёт личных финансов (Android, Kotlin, Jetpack Compose). Групповой проект, тема №1:
 доходы и расходы хранятся в Room, курсы валют приходят из API (open.er-api.com), аналитика по категориям (`groupingBy`).
