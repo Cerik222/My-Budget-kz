@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ортақ күйлер -->
+    <string name="state_loading">Жүктелуде…</string>
+    <string name="state_retry">Қайталау</string>
+
+    <!-- Қате хабарламалары (AppError) -->
+    <string name="error_no_internet">Интернет байланысы жоқ. Сақталған деректер көрсетілуде.</string>
+    <string name="error_timeout">Сервер жауап беру уақыты аяқталды. Қайталап көріңіз.</string>
+    <string name="error_server">Сервер қатесі орын алды. Кейінірек қайталап көріңіз.</string>
+    <string name="error_empty_response">Серверден бос жауап келді.</string>
+    <string name="error_unknown">Белгісіз қате орын алды.</string>
+
+    <!-- Санат атаулары (Labels.kt) -->
+    <string name="label_cat_food">Тамақ</string>
+    <string name="label_cat_transport">Көлік</string>
+    <string name="label_cat_housing">Тұрғын үй</string>
+    <string name="label_cat_health">Денсаулық</string>
+    <string name="label_cat_education">Оқу</string>
+    <string name="label_cat_entertainment">Ойын-сауық</string>
+    <string name="label_cat_shopping">Сатып алу</string>
+    <string name="label_cat_other_expense">Басқа шығыс</string>
+    <string name="label_cat_salary">Жалақы</string>
+    <string name="label_cat_scholarship">Шәкіртақы</string>
+    <string name="label_cat_gift">Сыйлық</string>
+    <string name="label_cat_other_income">Басқа кіріс</string>
+
+    <!-- Аналитика экраны -->
+    <string name="analytics_title">Аналитика</string>
+    <string name="analytics_period_month">Осы ай</string>
+    <string name="analytics_period_all">Барлық уақыт</string>
+    <string name="analytics_income">Кіріс</string>
+    <string name="analytics_expense">Шығыс</string>
+    <string name="analytics_balance">Қалдық</string>
+    <string name="analytics_by_category">Санат бойынша шығыстар</string>
+    <string name="analytics_no_expenses">Таңдалған кезеңде шығыс жоқ</string>
+    <string name="analytics_monthly_chart">Соңғы 6 ай (кіріс / шығыс)</string>
+    <string name="analytics_insights_title">Қаржылық кеңестер</string>
+    <string name="analytics_empty_title">Аналитика үшін дерек жоқ</string>
+    <string name="analytics_empty_text">Басты беттен кіріс немесе шығыс қосыңыз — есеп автоматты түрде жасалады</string>
+    <string name="analytics_skipped_note">Бағамы жоқ %1$d операция есепке алынбады</string>
+
+    <!-- Кеңестер (Insights) -->
+    <string name="insight_top_category">Ең көп шығыс — «%1$s» санаты (%2$d%%).</string>
+    <string name="insight_expense_up">Осы айдағы шығыс өткен айға қарағанда %1$d%% өсті.</string>
+    <string name="insight_expense_down">Тамаша! Шығыс өткен айға қарағанда %1$d%% азайды.</string>
+    <string name="insight_savings_positive">Жинақ үлесі: кірістің %1$d%% сақталды.</string>
+    <string name="insight_savings_negative">Назар аударыңыз: шығыс кірістен асып кетті.</string>
+    <string name="insight_month_forecast">Осы қарқынмен ай соңына дейін шамамен %1$s жұмсалады.</string>
+</resources>

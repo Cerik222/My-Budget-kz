@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ортақ жолдар. Әр қатысушы өз жолдарын ӨЗ файлына жазады:
+         strings_bakytbek.xml, strings_nurasyl.xml, strings_nurdaulet.xml.
+         Солай істесек, бір файлда конфликт болмайды. -->
+    <string name="app_name">My Budget kz</string>
+
+    <!-- Навигация -->
+    <string name="nav_home">Басты</string>
+    <string name="nav_analytics">Аналитика</string>
+    <string name="nav_rates">Бағам</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="add_transaction">Операция қосу</string>
+    <string name="back">Артқа</string>
+
+    <!-- Бос экрандар (уақытша, әркім өз экранын жасағанда өшіреді) -->
+    <string name="placeholder_owner">Бұл экранды жасайтын: %1$s</string>
+</resources>

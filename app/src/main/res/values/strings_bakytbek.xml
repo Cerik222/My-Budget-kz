@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Бақытбектің экрандарына арналған мәтіндер -->
+    <string name="home_title">Басты бет</string>
+    <string name="home_balance_label">Жалпы баланс</string>
+    <string name="home_income_label">Кіріс</string>
+    <string name="home_expense_label">Шығыс</string>
+    <string name="home_operations_title">Операциялар</string>
+    <string name="home_empty_title">Операциялар әлі жоқ</string>
+    <string name="home_empty_text">Алғашқы кіріс не шығысты қосу үшін «+» батырмасын басыңыз</string>
+    <string name="home_skipped_warning">Бағамы табылмаған %1$d операция балансқа кірмеді</string>
+    <string name="home_delete_content_desc">Операцияны өшіру</string>
+    <string name="home_deleted_snackbar">Операция өшірілді</string>
+    <string name="home_undo_action">Қайтару</string>
+
+    <!-- Операция қосу экраны -->
+    <string name="add_title">Операция қосу</string>
+    <string name="add_type_expense">Шығыс</string>
+    <string name="add_type_income">Кіріс</string>
+    <string name="add_amount_label">Сома</string>
+    <string name="add_amount_placeholder">Мысалы: 15000</string>
+    <string name="add_amount_error_empty">Соманы енгізіңіз</string>
+    <string name="add_amount_error_positive">Сома нөлден үлкен болуы керек</string>
+    <string name="add_currency_label">Валюта</string>
+    <string name="add_category_label">Санат</string>
+    <string name="add_category_error_mismatch">Санат операция түріне сәйкес емес</string>
+    <string name="add_note_label">Ескертпе (міндетті емес)</string>
+    <string name="add_note_placeholder">Мысалы: түскі ас</string>
+    <string name="add_save_button">Сақтау</string>
+
+    <!-- Санат атаулары (уақытша, Нұрдаулет Labels.kt қосқанша) -->
+    <string name="cat_food">Тамақ</string>
+    <string name="cat_transport">Көлік</string>
+    <string name="cat_housing">Тұрғын үй</string>
+    <string name="cat_health">Денсаулық</string>
+    <string name="cat_education">Оқу</string>
+    <string name="cat_entertainment">Ойын-сауық</string>
+    <string name="cat_shopping">Сатып алу</string>
+    <string name="cat_other_expense">Басқа шығыс</string>
+    <string name="cat_salary">Жалақы</string>
+    <string name="cat_scholarship">Шәкіртақы</string>
+    <string name="cat_gift">Сыйлық</string>
+    <string name="cat_other_income">Басқа кіріс</string>
+</resources>
